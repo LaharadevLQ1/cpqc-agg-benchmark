@@ -1,0 +1,16 @@
+node_modules/
+build/
+build_small/
+*.ptau
+*.zkey
+*.wtns
+proof.json
+proof_small.json
+public.json
+public_small.json
+input.json
+input_small.json
+verification_key.json
+vk_small.json
+benchmark_results.txt
+package-lock.json
